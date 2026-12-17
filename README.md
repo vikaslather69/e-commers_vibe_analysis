@@ -330,12 +330,12 @@ This project also helped me strengthen my ability to work with AI tools, underst
 
 My main objective throughout this project was to develop the ability to think like a data analyst, understand problems like a business analyst and present solutions that help business owners make informed decisions.
 
-Project Type: End-to-End Data Analytics and Business Intelligence Project
-Domain: Retail and Sales Analytics
-Analysis Period: January 2024 – December 2025
-Development Approach: AI-Assisted Development and Vibe Coding
-Dashboard Platform: Microsoft Power BI
-Total Dashboard Pages: 4
-Total DAX Measures: 29
-Business Presentation: 27 Slides
-Project Status: Completed
+- Project Type: End-to-End Data Analytics and Business Intelligence Project
+- Domain: Retail and Sales Analytics
+- Analysis Period: January 2024 – December 2025
+- Development Approach: AI-Assisted Development and Vibe Coding
+- Dashboard Platform: Microsoft Power BI
+- Total Dashboard Pages: 4
+- Total DAX Measures: 29
+- Business Presentation: 27 Slides
+- Project Status: Completed
