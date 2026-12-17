@@ -1,0 +1,101 @@
+product_id,product_name,category,sub_category,cost,selling_price,profit,profit_margin_pct,markup_pct,price_tier,margin_tier,category_avg_price,price_vs_category_avg,subcat_margin_diff,max_safe_discount_pct
+P0001,Stationery Product 1,Office Supplies,Stationery,115.78,163.24,47.46,29.07,40.99,Budget,Healthy Margin,509.54,-346.3,5.35,29.07
+P0002,Paper Product 2,Office Supplies,Paper,64.25,87.97,23.72,26.96,36.92,Budget,Healthy Margin,509.54,-421.57,0.38,26.96
+P0003,Cookware Product 3,Home & Kitchen,Cookware,770.19,1193.82,423.63,35.49,55.0,Luxury,High Margin,750.89,442.93,9.51,35.49
+P0004,Accessories Product 4,Electronics,Accessories,686.46,1026.06,339.6,33.1,49.47,Luxury,Healthy Margin,589.39,436.67,11.52,33.1
+P0005,Men Product 5,Clothing,Men,567.23,672.19,104.96,15.61,18.5,Premium,Healthy Margin,715.23,-43.04,-4.09,15.61
+P0006,Appliances Product 6,Home & Kitchen,Appliances,149.21,235.71,86.5,36.7,57.97,Mid-Range,High Margin,750.89,-515.18,8.52,36.7
+P0007,Printers Product 7,Office Supplies,Printers,854.41,1457.27,602.86,41.37,70.56,Luxury,High Margin,509.54,947.73,13.66,41.37
+P0008,Printers Product 8,Office Supplies,Printers,128.3,208.12,79.82,38.35,62.21,Mid-Range,High Margin,509.54,-301.42,10.64,38.35
+P0009,Accessories Product 9,Electronics,Accessories,785.27,941.01,155.74,16.55,19.83,Premium,Healthy Margin,589.39,351.62,-5.03,16.55
+P0010,Appliances Product 10,Home & Kitchen,Appliances,832.19,1005.24,173.05,17.21,20.79,Luxury,Healthy Margin,750.89,254.35,-10.97,17.21
+P0011,Stationery Product 11,Office Supplies,Stationery,415.83,493.47,77.64,15.73,18.67,Mid-Range,Healthy Margin,509.54,-16.07,-7.99,15.73
+P0012,Chairs Product 12,Furniture,Chairs,894.74,1450.14,555.4,38.3,62.07,Luxury,High Margin,692.83,757.31,12.68,38.3
+P0013,Printers Product 13,Office Supplies,Printers,263.26,323.43,60.17,18.6,22.86,Mid-Range,Healthy Margin,509.54,-186.11,-9.11,18.6
+P0014,Women Product 14,Clothing,Women,413.45,470.73,57.28,12.17,13.85,Mid-Range,Low Margin,715.23,-244.5,-17.34,12.17
+P0015,Decor Product 15,Home & Kitchen,Decor,897.03,1243.47,346.44,27.86,38.62,Luxury,Healthy Margin,750.89,492.58,2.55,27.86
+P0016,Stationery Product 16,Office Supplies,Stationery,359.55,422.42,62.87,14.88,17.49,Mid-Range,Low Margin,509.54,-87.12,-8.84,14.88
+P0017,Chairs Product 17,Furniture,Chairs,456.9,608.84,151.94,24.96,33.25,Premium,Healthy Margin,692.83,-83.99,-0.65,24.96
+P0018,Mobiles Product 18,Electronics,Mobiles,765.67,942.45,176.78,18.76,23.09,Premium,Healthy Margin,589.39,353.06,-3.86,18.76
+P0019,Chairs Product 19,Furniture,Chairs,44.02,52.42,8.4,16.02,19.08,Budget,Healthy Margin,692.83,-640.41,-9.59,16.02
+P0020,Cookware Product 20,Home & Kitchen,Cookware,729.28,1187.83,458.55,38.6,62.88,Luxury,High Margin,750.89,436.94,12.62,38.6
+P0021,Cookware Product 21,Home & Kitchen,Cookware,368.8,442.39,73.59,16.63,19.95,Mid-Range,Healthy Margin,750.89,-308.5,-9.35,16.63
+P0022,Women Product 22,Clothing,Women,305.85,494.11,188.26,38.1,61.55,Mid-Range,High Margin,715.23,-221.12,8.59,38.1
+P0023,Tables Product 23,Furniture,Tables,211.31,266.35,55.04,20.66,26.05,Mid-Range,Healthy Margin,692.83,-426.48,-7.76,20.66
+P0024,Paper Product 24,Office Supplies,Paper,827.54,956.81,129.27,13.51,15.62,Premium,Low Margin,509.54,447.27,-13.07,13.51
+P0025,Paper Product 25,Office Supplies,Paper,172.86,271.48,98.62,36.33,57.05,Mid-Range,High Margin,509.54,-238.06,9.75,36.33
+P0026,Mobiles Product 26,Electronics,Mobiles,567.0,733.81,166.81,22.73,29.42,Premium,Healthy Margin,589.39,144.42,0.11,22.73
+P0027,Men Product 27,Clothing,Men,771.98,938.66,166.68,17.76,21.59,Premium,Healthy Margin,715.23,223.43,-1.94,17.76
+P0028,Laptops Product 28,Electronics,Laptops,519.71,607.84,88.13,14.5,16.96,Premium,Low Margin,589.39,18.45,-16.17,14.5
+P0029,Men Product 29,Clothing,Men,722.34,986.11,263.77,26.75,36.52,Premium,Healthy Margin,715.23,270.88,7.05,26.75
+P0030,Laptops Product 30,Electronics,Laptops,320.28,484.37,164.09,33.88,51.23,Mid-Range,Healthy Margin,589.39,-105.02,3.21,33.88
+P0031,Appliances Product 31,Home & Kitchen,Appliances,113.67,163.53,49.86,30.49,43.86,Budget,Healthy Margin,750.89,-587.36,2.31,30.49
+P0032,Mobiles Product 32,Electronics,Mobiles,875.49,1140.5,265.01,23.24,30.27,Luxury,Healthy Margin,589.39,551.11,0.62,23.24
+P0033,Paper Product 33,Office Supplies,Paper,488.41,709.39,220.98,31.15,45.24,Premium,Healthy Margin,509.54,199.85,4.57,31.15
+P0034,Chairs Product 34,Furniture,Chairs,502.05,611.76,109.71,17.93,21.85,Premium,Healthy Margin,692.83,-81.07,-7.68,17.93
+P0035,Printers Product 35,Office Supplies,Printers,753.29,1002.9,249.61,24.89,33.14,Luxury,Healthy Margin,509.54,493.36,-2.82,24.89
+P0036,Kids Product 36,Clothing,Kids,882.0,1048.47,166.47,15.88,18.87,Luxury,Healthy Margin,715.23,333.24,-12.98,15.88
+P0037,Mobiles Product 37,Electronics,Mobiles,544.29,636.93,92.64,14.54,17.02,Premium,Low Margin,589.39,47.54,-8.08,14.54
+P0038,Stationery Product 38,Office Supplies,Stationery,242.44,407.88,165.44,40.56,68.24,Mid-Range,High Margin,509.54,-101.66,16.84,40.56
+P0039,Stationery Product 39,Office Supplies,Stationery,688.78,901.56,212.78,23.6,30.89,Premium,Healthy Margin,509.54,392.02,-0.12,23.6
+P0040,Appliances Product 40,Home & Kitchen,Appliances,778.2,884.44,106.24,12.01,13.65,Premium,Low Margin,750.89,133.55,-16.17,12.01
+P0041,Chairs Product 41,Furniture,Chairs,334.3,496.05,161.75,32.61,48.38,Mid-Range,Healthy Margin,692.83,-196.78,7.0,32.61
+P0042,Mobiles Product 42,Electronics,Mobiles,69.02,87.96,18.94,21.53,27.44,Budget,Healthy Margin,589.39,-501.43,-1.09,21.53
+P0043,Paper Product 43,Office Supplies,Paper,14.82,20.6,5.78,28.06,39.0,Budget,Healthy Margin,509.54,-488.94,1.48,28.06
+P0044,Laptops Product 44,Electronics,Laptops,265.87,386.64,120.77,31.24,45.42,Mid-Range,Healthy Margin,589.39,-202.75,0.57,31.24
+P0045,Storage Product 45,Furniture,Storage,244.48,312.94,68.46,21.88,28.0,Mid-Range,Healthy Margin,692.83,-379.89,-5.2,21.88
+P0046,Men Product 46,Clothing,Men,861.63,1047.14,185.51,17.72,21.53,Luxury,Healthy Margin,715.23,331.91,-1.98,17.72
+P0047,Men Product 47,Clothing,Men,406.08,493.29,87.21,17.68,21.48,Mid-Range,Healthy Margin,715.23,-221.94,-2.02,17.68
+P0048,Appliances Product 48,Home & Kitchen,Appliances,95.33,138.57,43.24,31.2,45.36,Budget,Healthy Margin,750.89,-612.32,3.02,31.2
+P0049,Tables Product 49,Furniture,Tables,588.64,908.38,319.74,35.2,54.32,Premium,High Margin,692.83,215.55,6.78,35.2
+P0050,Appliances Product 50,Home & Kitchen,Appliances,827.4,1253.56,426.16,34.0,51.51,Luxury,Healthy Margin,750.89,502.67,5.82,34.0
+P0051,Decor Product 51,Home & Kitchen,Decor,651.66,843.61,191.95,22.75,29.46,Premium,Healthy Margin,750.89,92.72,-2.55,22.75
+P0052,Men Product 52,Clothing,Men,386.04,453.69,67.65,14.91,17.52,Mid-Range,Low Margin,715.23,-261.54,-4.79,14.91
+P0053,Stationery Product 53,Office Supplies,Stationery,48.4,55.07,6.67,12.11,13.78,Budget,Low Margin,509.54,-454.47,-11.61,12.11
+P0054,Storage Product 54,Furniture,Storage,623.51,876.4,252.89,28.86,40.56,Premium,Healthy Margin,692.83,183.57,1.78,28.86
+P0055,Women Product 55,Clothing,Women,517.78,845.32,327.54,38.75,63.26,Premium,High Margin,715.23,130.09,9.24,38.75
+P0056,Women Product 56,Clothing,Women,546.21,736.19,189.98,25.81,34.78,Premium,Healthy Margin,715.23,20.96,-3.7,25.81
+P0057,Women Product 57,Clothing,Women,631.71,1078.55,446.84,41.43,70.73,Luxury,High Margin,715.23,363.32,11.92,41.43
+P0058,Tables Product 58,Furniture,Tables,359.06,477.75,118.69,24.84,33.06,Mid-Range,Healthy Margin,692.83,-215.08,-3.58,24.84
+P0059,Cookware Product 59,Home & Kitchen,Cookware,891.66,1334.89,443.23,33.2,49.71,Luxury,Healthy Margin,750.89,584.0,7.22,33.2
+P0060,Stationery Product 60,Office Supplies,Stationery,340.64,453.73,113.09,24.92,33.2,Mid-Range,Healthy Margin,509.54,-55.81,1.2,24.92
+P0061,Laptops Product 61,Electronics,Laptops,479.76,753.65,273.89,36.34,57.09,Premium,High Margin,589.39,164.26,5.67,36.34
+P0062,Cookware Product 62,Home & Kitchen,Cookware,186.59,282.03,95.44,33.84,51.15,Mid-Range,Healthy Margin,750.89,-468.86,7.86,33.84
+P0063,Accessories Product 63,Electronics,Accessories,243.66,351.53,107.87,30.69,44.27,Mid-Range,Healthy Margin,589.39,-237.86,9.11,30.69
+P0064,Cookware Product 64,Home & Kitchen,Cookware,757.41,902.56,145.15,16.08,19.16,Premium,Healthy Margin,750.89,151.67,-9.9,16.08
+P0065,Men Product 65,Clothing,Men,442.51,510.54,68.03,13.33,15.37,Premium,Low Margin,715.23,-204.69,-6.37,13.33
+P0066,Mobiles Product 66,Electronics,Mobiles,711.51,851.71,140.2,16.46,19.7,Premium,Healthy Margin,589.39,262.32,-6.16,16.46
+P0067,Women Product 67,Clothing,Women,890.89,1223.37,332.48,27.18,37.32,Luxury,Healthy Margin,715.23,508.14,-2.33,27.18
+P0068,Stationery Product 68,Office Supplies,Stationery,507.33,615.54,108.21,17.58,21.33,Premium,Healthy Margin,509.54,106.0,-6.14,17.58
+P0069,Chairs Product 69,Furniture,Chairs,612.85,805.04,192.19,23.87,31.36,Premium,Healthy Margin,692.83,112.21,-1.74,23.87
+P0070,Laptops Product 70,Electronics,Laptops,37.94,60.59,22.65,37.38,59.7,Budget,High Margin,589.39,-528.8,6.71,37.38
+P0071,Paper Product 71,Office Supplies,Paper,677.48,885.13,207.65,23.46,30.65,Premium,Healthy Margin,509.54,375.59,-3.12,23.46
+P0072,Cookware Product 72,Home & Kitchen,Cookware,230.43,276.5,46.07,16.66,19.99,Mid-Range,Healthy Margin,750.89,-474.39,-9.32,16.66
+P0073,Cookware Product 73,Home & Kitchen,Cookware,629.1,765.93,136.83,17.86,21.75,Premium,Healthy Margin,750.89,15.04,-8.12,17.86
+P0074,Stationery Product 74,Office Supplies,Stationery,405.74,497.71,91.97,18.48,22.67,Mid-Range,Healthy Margin,509.54,-11.83,-5.24,18.48
+P0075,Tables Product 75,Furniture,Tables,139.88,192.39,52.51,27.29,37.54,Budget,Healthy Margin,692.83,-500.44,-1.13,27.29
+P0076,Appliances Product 76,Home & Kitchen,Appliances,442.13,562.13,120.0,21.35,27.14,Premium,Healthy Margin,750.89,-188.76,-6.83,21.35
+P0077,Tables Product 77,Furniture,Tables,396.04,651.79,255.75,39.24,64.58,Premium,High Margin,692.83,-41.04,10.82,39.24
+P0078,Women Product 78,Clothing,Women,738.46,909.09,170.63,18.77,23.11,Premium,Healthy Margin,715.23,193.86,-10.74,18.77
+P0079,Stationery Product 79,Office Supplies,Stationery,76.83,101.93,25.1,24.62,32.67,Budget,Healthy Margin,509.54,-407.61,0.9,24.62
+P0080,Kids Product 80,Clothing,Kids,755.97,1064.41,308.44,28.98,40.8,Luxury,Healthy Margin,715.23,349.18,0.12,28.98
+P0081,Women Product 81,Clothing,Women,167.77,193.1,25.33,13.12,15.1,Budget,Low Margin,715.23,-522.13,-16.39,13.12
+P0082,Accessories Product 82,Electronics,Accessories,158.66,186.08,27.42,14.74,17.28,Budget,Low Margin,589.39,-403.31,-6.84,14.74
+P0083,Storage Product 83,Furniture,Storage,867.53,1248.02,380.49,30.49,43.86,Luxury,Healthy Margin,692.83,555.19,3.41,30.49
+P0084,Tables Product 84,Furniture,Tables,751.58,918.15,166.57,18.14,22.16,Premium,Healthy Margin,692.83,225.32,-10.28,18.14
+P0085,Stationery Product 85,Office Supplies,Stationery,327.75,540.67,212.92,39.38,64.96,Premium,High Margin,509.54,31.13,15.66,39.38
+P0086,Printers Product 86,Office Supplies,Printers,589.29,695.92,106.63,15.32,18.09,Premium,Healthy Margin,509.54,186.38,-12.39,15.32
+P0087,Women Product 87,Clothing,Women,228.34,371.57,143.23,38.55,62.73,Mid-Range,High Margin,715.23,-343.66,9.04,38.55
+P0088,Paper Product 88,Office Supplies,Paper,58.34,87.25,28.91,33.13,49.55,Budget,Healthy Margin,509.54,-422.29,6.55,33.13
+P0089,Cookware Product 89,Home & Kitchen,Cookware,756.14,881.68,125.54,14.24,16.6,Premium,Low Margin,750.89,130.79,-11.74,14.24
+P0090,Accessories Product 90,Electronics,Accessories,43.23,49.6,6.37,12.84,14.74,Budget,Low Margin,589.39,-539.79,-8.74,12.84
+P0091,Women Product 91,Clothing,Women,206.95,294.85,87.9,29.81,42.47,Mid-Range,Healthy Margin,715.23,-420.38,0.3,29.81
+P0092,Men Product 92,Clothing,Men,41.5,62.7,21.2,33.81,51.08,Budget,Healthy Margin,715.23,-652.53,14.11,33.81
+P0093,Appliances Product 93,Home & Kitchen,Appliances,594.21,907.16,312.95,34.5,52.67,Premium,Healthy Margin,750.89,156.27,6.32,34.5
+P0094,Paper Product 94,Office Supplies,Paper,695.08,869.42,174.34,20.05,25.08,Premium,Healthy Margin,509.54,359.88,-6.53,20.05
+P0095,Cookware Product 95,Home & Kitchen,Cookware,87.11,138.62,51.51,37.16,59.13,Budget,High Margin,750.89,-612.27,11.18,37.16
+P0096,Mobiles Product 96,Electronics,Mobiles,459.15,778.97,319.82,41.06,69.65,Premium,High Margin,589.39,189.58,18.44,41.06
+P0097,Tables Product 97,Furniture,Tables,802.79,1208.85,406.06,33.59,50.58,Luxury,Healthy Margin,692.83,516.02,5.17,33.59
+P0098,Kids Product 98,Clothing,Kids,817.94,1403.73,585.79,41.73,71.62,Luxury,High Margin,715.23,688.5,12.87,41.73
+P0099,Appliances Product 99,Home & Kitchen,Appliances,718.45,1124.95,406.5,36.13,56.58,Luxury,High Margin,750.89,374.06,7.95,36.13
+P0100,Women Product 100,Clothing,Women,258.19,437.27,179.08,40.95,69.36,Mid-Range,High Margin,715.23,-277.96,11.44,40.95
